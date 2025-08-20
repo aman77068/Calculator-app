@@ -1,0 +1,55 @@
+.calc{
+  border: 2px solid #000;
+  width: 310px;
+  height: 500px;
+  justify-self: center;
+  padding: 10px;
+  margin-top: 60px;
+  border-radius: 10px;
+  box-shadow: rgb(84, 150, 152) 0px 0px 10px;
+
+}
+.calc:hover {
+  transform: scale(1.02);
+}
+
+
+.input-field{
+  border-radius: 10px;
+  margin-bottom: 15px;
+  width: 280px; 
+  height: 45px;
+  box-shadow: rgb(84, 150, 152) 0px 0px 10px;
+
+}
+
+.btn1 {
+  height: 60px;
+  font-size: 22px;
+  border: none;
+  border-radius: 10px;
+  box-shadow: rgb(84, 150, 152) 0px 0px 10px;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+.btn1:active {
+  box-shadow: inset 3px 3px 6px #464749, inset -3px -3px 6px #fff;
+}
+
+.btn1:hover {
+  background: linear-gradient(145deg, #5da8b8, #8eb3d7);
+}
+
+.button-field {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  
+}
+
+h1{
+  text-align: center;
+  color: #000;
+}
+
+
